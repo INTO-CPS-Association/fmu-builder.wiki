@@ -4,7 +4,7 @@ For example, if a source file contains: `#ifndef DISABLE_PREFIX` and you want to
 ```DISABLE_PREFIX```
 
 # BRANCHES
-The branch `MWE_DARWIN64` contains a minimum working example that can be used to test CMAKE on mac.
+The branch `mwe_darwin64` contains a minimum working example that can be used to test CMAKE on mac.
 
 # TESTING FMUs
 There are two things involved in testing FMUs:
